@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deepak S Badiger | Portfolio</title>
+<style>
+:root{--bg:#0f1220;--surface:#181c30;--text:#e8eaf6;--muted:#9aa0c3;--accent:#6c8cff;--accent2:#35d0ba;--border:#272c4a}
+@media (prefers-color-scheme:light){:root{--bg:#f6f7fc;--surface:#fff;--text:#161a33;--muted:#5a6085;--accent:#3d5afe;--accent2:#00a58e;--border:#e0e3f2}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:.8rem 5%}
+nav .logo{font-weight:700;font-size:1.1rem}
+nav ul{list-style:none;display:flex;gap:1.2rem;flex-wrap:wrap}
+nav ul a{color:var(--muted);font-size:.9rem}
+nav ul a:hover{color:var(--accent)}
+section{max-width:1000px;margin:0 auto;padding:4rem 5%}
+h2{font-size:1.6rem;margin-bottom:1.5rem}
+h2::after{content:"";display:block;width:48px;height:3px;background:var(--accent);margin-top:.4rem;border-radius:2px}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center}
+.hero small{color:var(--accent2);font-weight:600;letter-spacing:.08em}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.1;margin:.5rem 0}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--muted);max-width:620px;margin-bottom:1.5rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{padding:.7rem 1.3rem;border-radius:8px;border:1px solid var(--accent);font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:1.2rem;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card h3{font-size:1.05rem;margin-bottom:.3rem}
+.card .meta{color:var(--accent2);font-size:.8rem;margin-bottom:.5rem}
+.card p,.card li{color:var(--muted);font-size:.92rem}
+.card ul{padding-left:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{background:var(--surface);border:1px solid var(--border);padding:.3rem .8rem;border-radius:99px;font-size:.85rem}
+.skillgroup{margin-bottom:1.2rem}
+.skillgroup h3{font-size:.9rem;color:var(--muted);margin-bottom:.5rem;font-weight:600}
+.timeline{border-left:2px solid var(--border);padding-left:1.2rem}
+.timeline .card{margin-bottom:1rem}
+form{display:grid;gap:.8rem;max-width:520px}
+input,textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+button{cursor:pointer;font:inherit}
+#formMsg{color:var(--accent2);font-size:.9rem;min-height:1.2em}
+.social{display:flex;gap:.8rem;margin-top:1.5rem}
+.social a{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:99px;font-size:.9rem;font-weight:600;transition:.2s}
+.social a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.social svg{width:20px;height:20px;fill:currentColor}
+footer{text-align:center;color:var(--muted);padding:2rem;border-top:1px solid var(--border);font-size:.85rem}
+.fade{opacity:0;transform:translateY(16px);transition:.6s}
+.fade.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+</svg>
+<nav>
+  <span class="logo">Vinay T<span style="color:var(--accent)">.</span></span>
+  <ul>
+    <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li>
+    <li><a href="#achievements">Achievements</a></li><li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+  <small>COMPUTER SCIENCE &amp; ENGINEERING STUDENT</small>
+  <h1>Hi, I'm <span>Vinay Tarikoppa</span></h1>
+  <p>I build web experiences with React.js and Node.js, and I care about clean UI, cybersecurity and IoT-driven ideas. Based in Hubli, Karnataka.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">View Projects</a>
+    <a class="btn" href="#contact">Get in Touch</a>
+  </div>
+  <div class="social">
+    <a href="https://github.com/vinaytarikoppa75" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg>GitHub</a>
+    <a href="" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
+  </div>
+</section>
+
+<section id="about" class="fade">
+  <h2>About Me</h2>
+  <p style="color:var(--muted)">I'm a motivated Computer Science Engineering student with hands-on industrial experience in the Quality Department (Wiring Harness) at YAZAKI India and a 640-hour cybersecurity internship. I've built projects with React.js and Node.js, taken part in four 24-hour hackathons (winning Best UI Project), and helped organize an IEEE conference as a Student Coordinator.</p>
+</section>
+
+
+
+
+</section>
+
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+  <div class="skillgroup"><h3>Frontend</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React.js</span></div></div>
+  <div class="skillgroup"><h3>Languages</h3><div class="chips"><span class="chip">Java (Basic)</span><span class="chip">Python (Basic)</span></div></div>
+<span class="chip">UI Design</span></div></div>
+  <div class="skillgroup"><h3>Soft Skills</h3><div class="chips"><span class="chip">Problem-Solving</span><span class="chip">Teamwork</span><span class="chip">Communication</span><span class="chip">Leadership</span><span class="chip">Adaptability</span><span class="chip">Time Management</span></div></div>
+</section>
+
+<section id="achievements" class="fade">
+  <h2>Achievements &amp; Leadership</h2>
+  <div class="grid">
+    <div class="card"><h3>🏆 Best UI Project Award</h3><p>24-hour hackathon at Rural Engineering College, Hulkoti.</p></div>
+   
+    <div class="card"><h3>💻 2 Hackathons</h3><p>Four 24-hour hackathons: two hosted by my college, two by other engineering colleges.</p></div>
+    
+    
+    <div class="card"><h3>🏃 State-Level Athletics</h3><p>Participated in state-level running competitions.</p></div>
+  </div>
+</section>
+
+<section id="education" class="fade">
+  <h2>Education</h2>
+  <div class="timeline">
+    <div class="card"><h3>B.E. in Computer Science &amp; Engineering</h3><div class="meta">Expected 2028 · CGPA 7</div><p>Smt Kamala and Shree Venkappa M Agadi College of Engineering and Technology, Laxmeshwar</p></div>
+    <div class="card"><h3>ICS Mahesh Pu collage, Dharwad</h3><div class="meta">2022 – 2025 · per:63%</div></div>
+    <div class="card"><h3>Secondary Education</h3><div class="meta">82%</div><p>Swami Vivekananada English Medium School, Bilagi/p></div>
+  </div>
+</section>
+
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <p style="color:var(--muted)">
+    <a href="mailto:vinaytarikoppa75@gmail.com">vinaytarikoppa75@gmail.com</a> ·
+    <a href="tel:+919986331371">+91 7204154315</a>
+  </p>
+  <div class="social" style="margin-bottom:1.5rem">
+    <a href="" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-github"/></svg>GitHub</a>
+    <a href="" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-linkedin"/></svg>LinkedIn</a>
+  </div>
+  <form id="contactForm">
+    <input id="name" placeholder="Your name" required>
+    <input id="email" type="email" placeholder="Your email" required>
+    <textarea id="message" rows="4" placeholder="Your message" required></textarea>
+    <button class="btn primary" type="submit">Send Message</button>
+    <div id="formMsg"></div>
+  </form>
+</section>
+
+<footer>© <span id="year"></span>Vinay T · Dharwad, Karnataka</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Fade-in on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); }
+}), { threshold: .1 });
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+// Contact form: opens the user's mail app (no backend needed)
+document.getElementById('contactForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('name').value;
+  const em = document.getElementById('email').value;
+  const m = document.getElementById('message').value;
+  const body = encodeURIComponent(m + '\n\nFrom: ' + n + ' (' + em + ')');
+  window.location.href = 'vinaytarikoppa75@gmail.com' + encodeURIComponent('Portfolio enquiry from ' + n) + '&body=' + body;
+  document.getElementById('formMsg').textContent = 'Opening your email app...';
+});
+</script>
+</body>
+</html>
